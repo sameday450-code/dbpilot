@@ -1,0 +1,3 @@
+{
+  "expo": { "name": "Parcel", "slug": "parcel", "scheme": "parcel", "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "automatic", "plugins": ["expo-router", "expo-secure-store", ["expo-location", { "locationWhenInUsePermission": "Parcel uses your location to set pickup and show delivery progress." }]], "experiments": { "typedRoutes": true } }
+}
